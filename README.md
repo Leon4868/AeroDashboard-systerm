@@ -2,6 +2,17 @@
 
 一个基于 React、TypeScript 与 Vite 构建的现代化后台管理系统示例。项目聚焦于清爽的管理台体验，包含登录鉴权、数据看板、用户管理、产品管理、系统设置、主题切换与 Toast 反馈等常见后台能力，适合作为中后台项目原型、前端练习项目或二次开发模板。
 
+## 🤖 项目生成说明
+
+本项目代码由自动化工作流辅助生成，整体过程以「需求任务 → 实施计划 → 编码实现」为主线，并结合 Gemini 模型完成页面设计、组件拆分、功能实现与交互细节补全。
+
+工作流相关文档保存在 [`autoWorkFlow`](autoWorkFlow/) 目录中：
+
+- [`task.md`](autoWorkFlow/task.md)：记录阶段性实施任务清单与完成状态
+- [`implementation_plan.md`](autoWorkFlow/implementation_plan.md)：记录项目架构、页面规划、组件设计与验证方案
+
+这些文档可以帮助你了解项目从需求拆解到代码落地的完整过程，也方便后续复盘、二次开发或继续扩展工作流能力。
+
 ## ✨ 功能亮点
 
 - 🔐 登录鉴权：内置路由守卫，未登录用户自动跳转登录页
@@ -79,6 +90,9 @@ npm run lint
 
 ```text
 .
+├── autoWorkFlow/           # 自动化工作流产物：任务清单与实施计划
+│   ├── implementation_plan.md
+│   └── task.md
 ├── public/                 # 静态资源
 ├── src/
 │   ├── assets/             # 项目资源
@@ -126,6 +140,7 @@ npm run lint
 
 ## 📝 开发说明
 
+- 本项目由工作流 + Gemini 模型辅助完成，`autoWorkFlow` 中保留了计划与任务记录
 - 当前数据主要保存在组件状态或 `localStorage` 中，刷新页面后部分配置会保留
 - 登录、用户、商品等业务逻辑均为 Mock 实现
 - 图表未依赖第三方图表库，主要通过 SVG 与 CSS 实现
